@@ -1,0 +1,10 @@
+
+{
+  "name": "Human Resource and Hiring",
+  "description": "A high-end multimodal AI platform for human resources, recruitment, and talent intelligence, featuring AI interviewing, resume analysis, and employer branding tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
